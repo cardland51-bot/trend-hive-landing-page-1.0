@@ -1,0 +1,1 @@
+# trend-hive-landing-page-1.0
